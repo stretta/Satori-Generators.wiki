@@ -10,3 +10,6 @@ Satori Generators is a set of Max abstractions and snippets for composition and 
 ### Requirements
 * AudioMix blocks package (available via package manager)
 * HIN package (available here on github/stretta)
+
+### Installation
+Install in /Max  8/Packages
